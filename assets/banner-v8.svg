@@ -32,12 +32,12 @@
 <circle cx="64" cy="97" r="5" fill="#e8343c"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
 <polygon points="70,150 760,104 764,112 74,158" fill="#2aa7e0" opacity="0.55"/>
 <polygon points="90,166 740,124 742,130 92,172" fill="#e8343c" opacity="0.6"/>
-<g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="normal" font-size="72" font-weight="900" letter-spacing="5.142857142857143" >
-<g transform="translate(80 172) skewX(-16)">
-<text x="-3.272727272727273" y="2.6181818181818186" fill="#2aa7e0" opacity="0.9">VENKAT PAVAN</text>
-<text x="3.9272727272727272" y="-2.6181818181818186" fill="#e8343c" opacity="0.9">VENKAT PAVAN</text>
-<text x="0" y="0" fill="#f1eee8" stroke="#05070f" stroke-width="3" paint-order="stroke">VENKAT PAVAN</text>
-</g><line x1="178.55360000000002" y1="176" x2="208.7936" y2="114.4" stroke="#05070f" stroke-width="3.272727272727273"/><line x1="348.93440000000004" y1="176" x2="379.17440000000005" y2="114.4" stroke="#05070f" stroke-width="3.272727272727273"/><line x1="536.9408000000001" y1="176" x2="567.1808000000001" y2="114.4" stroke="#05070f" stroke-width="3.272727272727273"/></g>
+<g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="normal" font-size="52" font-weight="900" letter-spacing="3.7142857142857144" >
+<g transform="translate(80 170) skewX(-16)">
+<text x="-2.3636363636363638" y="1.890909090909091" fill="#2aa7e0" opacity="0.9">PASAM VENKAT PAVAN</text>
+<text x="2.8363636363636364" y="-1.890909090909091" fill="#e8343c" opacity="0.9">PASAM VENKAT PAVAN</text>
+<text x="0" y="0" fill="#f1eee8" stroke="#05070f" stroke-width="2.1666666666666665" paint-order="stroke">PASAM VENKAT PAVAN</text>
+</g><line x1="189.3664" y1="174" x2="211.20639999999997" y2="128.4" stroke="#05070f" stroke-width="2.3636363636363638"/><line x1="373.9456" y1="174" x2="395.7856" y2="128.4" stroke="#05070f" stroke-width="2.3636363636363638"/><line x1="577.6192" y1="174" x2="599.4592" y2="128.4" stroke="#05070f" stroke-width="2.3636363636363638"/></g>
 <rect x="80" y="196" height="4" rx="2" fill="url(#hot)" width="0"><animate attributeName="width" values="0;420;420" keyTimes="0;0.25;1" dur="4s" fill="freeze"/></rect>
 <text x="80" y="240" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="italic" font-size="20" font-weight="700" fill="#9aa3b5" letter-spacing="1">Engineer  ·  Strategist  ·  Builder of honest systems</text>
 <text x="80" y="292" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-style="italic" font-weight="700" font-size="18" fill="#f1eee8" opacity="1"><tspan fill="#e8343c">&gt; </tspan>I build complete systems, end to end.<animate attributeName="opacity" dur="9s" repeatCount="indefinite" values="1;1;1;1;0;0" keyTimes="0;0.01;0.02;0.303;0.333;1"/></text>
