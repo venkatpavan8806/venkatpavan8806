@@ -14,7 +14,12 @@
 <rect width="5" height="250" fill="url(#hot)"/>
 <text x="28" y="40" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="11" letter-spacing="3" fill="#f2b33d">MISSION 01</text>
 <text x="414" y="40" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="11" letter-spacing="2" fill="#9aa3b5">COMPUTER VISION</text>
-<text x="28" y="76" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#f1eee8">Terrain-Aware Aerial Detection</text>
+<g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="900" letter-spacing="1.5714285714285714" >
+<g transform="translate(30 78) skewX(-16)">
+<text x="-1" y="0.8" fill="#2aa7e0" opacity="0.9">Terrain-Aware Aerial Detection</text>
+<text x="1.2" y="-0.8" fill="#e8343c" opacity="0.9">Terrain-Aware Aerial Detection</text>
+<text x="0" y="0" fill="#f1eee8" stroke="#05070f" stroke-width="1.5" paint-order="stroke">Terrain-Aware Aerial Detection</text>
+</g></g>
 <text x="28" y="108" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#9aa3b5">Recognises dust/haze vs. sun glare in drone images</text>
 <text x="28" y="130" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#9aa3b5">(~95% accuracy), applies the matching restoration,</text>
 <text x="28" y="152" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#9aa3b5">then detects objects with YOLO11n. Recovers mAP50</text>
