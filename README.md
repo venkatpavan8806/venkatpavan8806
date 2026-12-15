@@ -14,17 +14,20 @@
 <tr>
 <td width="56%" valign="top">
 
-I'm **Pasam Venkat Pavan**, a B.Tech **Cyber Security** student at **Amrita Vishwa Vidyapeetham, Chennai**.
+I'm **Pasam Venkat Pavan**, a Computer Science undergraduate specializing in **Cybersecurity** at **Amrita Vishwa Vidyapeetham** (B.Tech CSE-Cybersecurity, 2024 – present · CGPA **8.53**).
 
-My degree taught me to think like an attacker. What I enjoy most, though, is building **complete systems end to end**: data pipelines, ML models, backends, and the interface on top.
+I have hands-on experience building secure systems and applications. I'm proficient in **C/C++, Python** and modern web technologies, with a strong foundation in **cryptography, systems programming and network security**. I'm passionate about developing solutions that strengthen security, ensure integrity, and enhance system reliability.
 
-- 🧠 **AI/ML:** computer vision (YOLO11, OpenCV), LLM & RAG pipelines, graph analytics, time-series forecasting
-- 🛠️ **Full-stack:** Next.js, React, TypeScript, FastAPI, Postgres / Supabase
-- 🛡️ **Security:** forensics, threat detection, secure design, built into everything
+- 💻 **Languages:** C, C++, Java, Python, SQL
+- 🌐 **Web:** HTML, CSS, JavaScript
+- 🛡️ **Cybersecurity:** Network Security, Ethical Hacking, Cloud Security, Malware Analysis
+- 🧰 **Tools:** Kali Linux, BlackArch, Nmap, Burp Suite, Wireshark, Git
 
-🎓 **NPTEL Elite** in Ethical Hacking and Algorithms
+🎓 **Certifications:** Palo Alto Networks (Introduction to Cybersecurity, Network Security, Cloud Security, SOC Fundamentals) · Oracle Certified Foundations Associate · NPTEL Elite (Ethical Hacking, Algorithms) · NPTEL C Programming
 
-🔭 Sharpening **DSA** and shipping side projects. Open to **SWE, ML/AI and security internships**.
+🏆 Organized **Dual Key Quest** and **Deltabuild** (24-hour hackathon) · Mentor, **Cognizance Club**
+
+🔭 Open to **cybersecurity, SWE and ML/AI internships**.
 
 </td>
 <td width="44%" align="center" valign="middle">
