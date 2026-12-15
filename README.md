@@ -1,11 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00c9a7&height=220&section=header&text=Venkat%20Pavan&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Cyber%20Security%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Full-Stack%20Builder&descAlignY=58&descSize=20" alt="Venkat Pavan banner" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00c9a7&height=220&section=header&text=Venkat%20Pavan&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20Security&descAlignY=58&descSize=20" alt="Venkat Pavan banner" width="100%"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/venkatpavan8806">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00C9A7&center=true&vCenter=true&width=720&lines=B.Tech+Cyber+Security+%40+Amrita+Vishwa+Vidyapeetham;Building+AI+that+hands+humans+evidence%2C+not+verdicts;Digital+forensics+%E2%80%A2+Threat+forecasting+%E2%80%A2+Computer+vision;2x+Smart+India+Hackathon+2026+builds;NPTEL+Elite+%E2%80%93+Ethical+Hacking+%26+Algorithms" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00C9A7&center=true&vCenter=true&width=720&lines=I+build+complete+systems%2C+end+to+end;AI%2FML+%E2%80%A2+Computer+vision+%E2%80%A2+LLMs+%26+RAG;Full-stack+apps+with+Next.js+%2B+FastAPI;Security-minded+in+everything+I+ship;2x+Smart+India+Hackathon+2026+builds" alt="Typing intro"/>
   </a>
 </p>
 
@@ -20,21 +20,21 @@
 
 ## 🧑‍💻 About me
 
-I'm **Venkat Pavan Pasam**, a B.Tech **Cyber Security** student at **Amrita Vishwa Vidyapeetham, Chennai**. I build security and AI systems that are honest about what they can and can't do: tools that **surface evidence and probabilities for a human to decide**, rather than black-box verdicts.
+I'm **Venkat Pavan Pasam**, an engineering student at **Amrita Vishwa Vidyapeetham, Chennai**. I like building complete systems end to end: data pipelines, ML models, backends and the UI on top. I care about software that is honest about what it can and can't do, so my projects **give people evidence and probabilities to decide with**, not black-box answers.
 
-- 🛡️ **Focus:** digital forensics, network threat forecasting, secure AI pipelines
-- 🤖 **Also into:** computer vision (YOLO), RAG / LLM systems, graph analytics
-- 🌐 **Ships:** full-stack apps with Next.js, FastAPI, Postgres/Supabase
+- 🤖 **AI/ML:** computer vision (YOLO11, OpenCV), LLM and RAG systems, graph analytics, time-series forecasting
+- 🌐 **Full-stack:** Next.js, React, TypeScript, FastAPI, Postgres/Supabase, deployed on Vercel
+- 🛡️ **Security:** forensics, threat detection and secure design, which I bring to whatever I build
 - 🏆 **Smart India Hackathon 2026**: Team CARIBBEAN (SIH26189, SIH26153)
 - 🎓 **NPTEL Elite ×2**: Ethical Hacking (IIT Kharagpur), Design & Analysis of Algorithms (IIT Dhanbad)
-- 🔭 **Now:** hands-on practice in safe lab setups + competitive problem solving
+- 🔭 **Now:** sharpening DSA and problem solving, and shipping side projects
 
 ```yaml
 name: Venkat Pavan Pasam
-role: Cyber Security undergrad | Security + AI engineer
-education: B.Tech Cyber Security, Amrita Vishwa Vidyapeetham, Chennai
-interests: [digital-forensics, threat-intelligence, ml-security, computer-vision, rag]
-looking_for: [security internships, ml/ai internships, research collaborations]
+role: Software engineer | AI/ML + Full-stack + Security
+education: B.Tech, Amrita Vishwa Vidyapeetham, Chennai
+interests: [machine-learning, computer-vision, llms-rag, full-stack, systems, security]
+looking_for: [software engineering internships, ml/ai roles, security roles, research collaborations]
 principle: "Data -> Evidence -> Human decision. Never AI -> Verdict."
 ```
 
@@ -50,12 +50,12 @@ principle: "Data -> Evidence -> Human decision. Never AI -> Verdict."
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/MITRE%20ATT%26CK-mapping-c0392b?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Digital%20Forensics-Windows%20artifacts-34495e?style=flat-square"/>
   <img src="https://img.shields.io/badge/YOLO11-object%20detection-00c9a7?style=flat-square"/>
-  <img src="https://img.shields.io/badge/NetworkX-graph%20analytics-2980b9?style=flat-square"/>
   <img src="https://img.shields.io/badge/RAG-FAISS%20%2B%20LLMs-8e44ad?style=flat-square"/>
+  <img src="https://img.shields.io/badge/NetworkX-graph%20analytics-2980b9?style=flat-square"/>
   <img src="https://img.shields.io/badge/spaCy-NLP-09a3d5?style=flat-square"/>
+  <img src="https://img.shields.io/badge/REST%20APIs-FastAPI%20%2F%20Next.js-34495e?style=flat-square"/>
+  <img src="https://img.shields.io/badge/MITRE%20ATT%26CK-mapping-c0392b?style=flat-square"/>
 </p>
 
 ---
@@ -66,54 +66,54 @@ principle: "Data -> Evidence -> Human decision. Never AI -> Verdict."
 <tr>
 <td width="50%" valign="top">
 
+### 🛰️ [Terrain-Aware Aerial Detection](https://github.com/venkatpavan8806/terrain-aware-aerial-detection)
+**Computer vision.** Drone-image pipeline. It recognises dust/haze vs. sun glare (**~95% accuracy**), applies the matching classical restoration, then detects objects with **YOLO11n** fine-tuned on VisDrone. It recovers mAP50 under degradation with no detector retraining.
+
+`PyTorch` `YOLO11` `OpenCV` `MobileNetV2`
+
+</td>
+<td width="50%" valign="top">
+
+### 🌾 [ASTRA-MESH](https://github.com/venkatpavan8806/ASTRA-MESH)
+**LLMs and RAG.** Multilingual agricultural assistant for farmers. It combines FAISS retrieval, NLLB translation and Qwen2.5, with dataset-integrity hashing and audit logs, and is reachable over WhatsApp.
+
+`Python` `RAG` `FAISS` `LLMs` `NLLB`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🕸️ [Consolidated Intelligence Platform](https://github.com/venkatpavan8806/Consolidated-Intelligence-Platform-)
-**SIH 2026 · SIH26189.** AI-assisted criminal-network analysis. Ingests FIRs, call records and financial transactions, resolves identities, builds a relationship graph and detects hidden patterns such as mule-account layering and burner-SIM rotation. Every lead is evidence-backed, with a tamper-evident audit chain and RBAC.
+**SIH 2026 · Graph analytics + full-stack.** Ingests reports, call records and financial transactions, resolves identities, builds a relationship graph and detects hidden patterns, all inside an investigator dashboard. Every lead is evidence-backed, with an audit chain and RBAC.
 
 `FastAPI` `NetworkX` `spaCy` `React` `TypeScript`
 
 </td>
 <td width="50%" valign="top">
 
-### 📈 [Network Attack Forecasting](https://github.com/venkatpavan8806/Network-attack-forecasting)
-**SIH 2026 · SIH26153 (NCIIPC).** Forecasts infiltration likelihood from raw, pre-detection flow and packet telemetry. Output is a calibrated, explained probability trajectory with measured lead time over a static baseline, never just "attack confirmed".
-
-`Python` `ML` `Time-series` `Explainability` `TypeScript`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔍 [RansomTrace](https://github.com/venkatpavan8806/CYBER-FORENSICS)
-**Cyber forensics capstone.** Offline tool that ingests Windows disk images or artifact sets and correlates evidence of ransomware encryption, shadow-copy deletion and registry tampering into a human-validated, **MITRE ATT&CK-tagged** report.
-
-`Python` `Forensics` `Registry analysis` `Jinja`
-
-</td>
-<td width="50%" valign="top">
-
-### 🛰️ [Terrain-Aware Aerial Detection](https://github.com/venkatpavan8806/terrain-aware-aerial-detection)
-Drone-image pipeline. It recognises dust/haze vs. sun glare (**~95% accuracy**), applies the matching classical restoration, then detects objects with **YOLO11n** fine-tuned on VisDrone. It recovers mAP50 under degradation with no detector retraining.
-
-`PyTorch` `YOLO11` `OpenCV` `MobileNetV2`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧱 [Siege: Defacement Detection](https://github.com/venkatpavan8806/siege-app)
-Monitors websites for content changes, uses an LLM to classify each change as benign or likely defacement, and raises alerts with an explainable risk score. **[Live demo ↗](https://siege-app-pvmc.vercel.app/dashboard)**
+### 🧱 [Siege](https://github.com/venkatpavan8806/siege-app)
+**Full-stack + LLM.** Monitors websites for content changes, uses an LLM to classify each change as benign or likely defacement, and raises alerts with an explainable risk score. **[Live demo ↗](https://siege-app-pvmc.vercel.app/dashboard)**
 
 `Next.js 14` `PostgreSQL` `Prisma` `LLM`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-### 🌾 [ASTRA-MESH](https://github.com/venkatpavan8806/ASTRA-MESH)
-Zero-trust, multilingual agricultural RAG assistant. It combines FAISS retrieval, NLLB translation and Qwen2.5 with dataset-integrity hashing and audit logs, and is reachable over WhatsApp.
+### 📈 [Network Attack Forecasting](https://github.com/venkatpavan8806/Network-attack-forecasting)
+**SIH 2026 · Time-series ML.** Forecasts infiltration likelihood from raw network telemetry before any attack is flagged. Output is a calibrated, explained probability trajectory with measured lead time over a static baseline.
 
-`Python` `RAG` `FAISS` `LLMs` `Security`
+`Python` `ML` `Time-series` `Explainability` `TypeScript`
+
+</td>
+<td width="50%" valign="top">
+
+### 🔍 [RansomTrace](https://github.com/venkatpavan8806/CYBER-FORENSICS)
+**Forensics tooling.** Offline CLI that ingests Windows disk images or artifact sets and correlates evidence of ransomware encryption, shadow-copy deletion and registry tampering into a **MITRE ATT&CK-tagged** report.
+
+`Python` `CLI` `Registry analysis` `Jinja`
 
 </td>
 </tr>
@@ -172,7 +172,7 @@ Zero-trust, multilingual agricultural RAG assistant. It combines FAISS retrieval
   <!-- Add LinkedIn: <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/></a> -->
 </p>
 
-<p align="center"><i>"To protect a system, understand how it can be attacked, and test only what you have permission to test."</i></p>
+<p align="center"><i>"Getting a right answer is only the start. The real question is what it costs, and whether there's a better way."</i></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c9a7,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
