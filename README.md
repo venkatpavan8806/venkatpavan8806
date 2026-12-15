@@ -84,7 +84,12 @@ My degree taught me to think like an attacker. What I enjoy most, though, is bui
   </picture>
 </p>
 
-<img src="./assets/closing.svg?v=6" width="100%" alt="Security systems fail more often due to human error than technical flaws. Open to internships and collaborations."/>
+<a href="mailto:pasamvenkatpavan@gmail.com?subject=%5BGH-PROFILE%5D%20Internship%20%2F%20Collaboration%20Inquiry&body=Dear%20Venkat%2C%0A%0AI%20came%20across%20your%20GitHub%20profile%20and%20was%20impressed%20by%20your%20work%20across%20AI%2FML%2C%20full-stack%20development%20and%20security.%20I%20would%20like%20to%20connect%20with%20you%20regarding%20a%20potential%20internship%20or%20collaboration%20opportunity.%0A%0AI%20would%20be%20glad%20to%20share%20more%20details%20about%20the%20role%20or%20project%20and%20discuss%20how%20your%20skills%20could%20be%20a%20good%20fit.%20Please%20let%20me%20know%20a%20convenient%20time%20for%20a%20short%20conversation.%0A%0ALooking%20forward%20to%20hearing%20from%20you.%0A%0ABest%20regards"><img src="./assets/closing.svg?v=6" width="100%" alt="Security systems fail more often due to human error than technical flaws. Open to internships and collaborations."/></a>
+
+<p align="center">
+  <a href="mailto:pasamvenkatpavan@gmail.com?subject=%5BGH-PROFILE%5D%20Internship%20%2F%20Collaboration%20Inquiry&body=Dear%20Venkat%2C%0A%0AI%20came%20across%20your%20GitHub%20profile%20and%20was%20impressed%20by%20your%20work%20across%20AI%2FML%2C%20full-stack%20development%20and%20security.%20I%20would%20like%20to%20connect%20with%20you%20regarding%20a%20potential%20internship%20or%20collaboration%20opportunity.%0A%0AI%20would%20be%20glad%20to%20share%20more%20details%20about%20the%20role%20or%20project%20and%20discuss%20how%20your%20skills%20could%20be%20a%20good%20fit.%20Please%20let%20me%20know%20a%20convenient%20time%20for%20a%20short%20conversation.%0A%0ALooking%20forward%20to%20hearing%20from%20you.%0A%0ABest%20regards"><img src="https://img.shields.io/badge/✉%20Open%20to%20internships%20%26%20collaborations-Click%20to%20email%20me-e8343c?style=for-the-badge&labelColor=1c2233" alt="Open to internships and collaborations: click to email me"/></a>
+</p>
+<p align="center"><sub>Or write to <a href="mailto:pasamvenkatpavan@gmail.com">pasamvenkatpavan@gmail.com</a></sub></p>
 
 <p align="center">
   <a href="https://github.com/venkatpavan8806"><img src="https://img.shields.io/badge/GitHub-venkatpavan8806-e8343c?style=for-the-badge&logo=github&logoColor=white&labelColor=1c2233"/></a>
