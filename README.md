@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/venkatpavan8806">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00C9A7&center=true&vCenter=true&width=720&lines=I+build+complete+systems%2C+end+to+end;AI%2FML+%E2%80%A2+Computer+vision+%E2%80%A2+LLMs+%26+RAG;Full-stack+apps+with+Next.js+%2B+FastAPI;Security-minded+in+everything+I+ship;2x+Smart+India+Hackathon+2026+builds" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00C9A7&center=true&vCenter=true&width=720&lines=Cyber+Security+student+%40+Amrita;I+build+complete+systems%2C+end+to+end;AI%2FML+%E2%80%A2+Computer+vision+%E2%80%A2+LLMs+%26+RAG;Full-stack+apps+with+Next.js+%2B+FastAPI;Security-minded+in+everything+I+ship;2x+Smart+India+Hackathon+2026+builds" alt="Typing intro"/>
   </a>
 </p>
 
@@ -20,7 +20,7 @@
 
 ## 🧑‍💻 About me
 
-I'm **Venkat Pavan Pasam**, an engineering student at **Amrita Vishwa Vidyapeetham, Chennai**. I like building complete systems end to end: data pipelines, ML models, backends and the UI on top. I care about software that is honest about what it can and can't do, so my projects **give people evidence and probabilities to decide with**, not black-box answers.
+I'm **Venkat Pavan Pasam**, a B.Tech **Cyber Security** student at **Amrita Vishwa Vidyapeetham, Chennai**. My degree taught me to think like an attacker, but what I enjoy most is building complete systems end to end: data pipelines, ML models, backends and the UI on top. I care about software that is honest about what it can and can't do, so my projects **give people evidence and probabilities to decide with**, not black-box answers.
 
 - 🤖 **AI/ML:** computer vision (YOLO11, OpenCV), LLM and RAG systems, graph analytics, time-series forecasting
 - 🌐 **Full-stack:** Next.js, React, TypeScript, FastAPI, Postgres/Supabase, deployed on Vercel
@@ -32,7 +32,7 @@ I'm **Venkat Pavan Pasam**, an engineering student at **Amrita Vishwa Vidyapeeth
 ```yaml
 name: Venkat Pavan Pasam
 role: Software engineer | AI/ML + Full-stack + Security
-education: B.Tech, Amrita Vishwa Vidyapeetham, Chennai
+education: B.Tech Cyber Security, Amrita Vishwa Vidyapeetham, Chennai
 interests: [machine-learning, computer-vision, llms-rag, full-stack, systems, security]
 looking_for: [software engineering internships, ml/ai roles, security roles, research collaborations]
 principle: "Data -> Evidence -> Human decision. Never AI -> Verdict."
