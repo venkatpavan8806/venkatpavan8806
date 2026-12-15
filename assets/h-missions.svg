@@ -8,13 +8,13 @@
 <pattern id="hex" width="28" height="48.5" patternUnits="userSpaceOnUse" patternTransform="scale(1)">
   <path d="M14 0 L28 8.08 L28 24.25 L14 32.33 L0 24.25 L0 8.08 Z M14 32.33 L14 48.5" fill="none" stroke="#f1eee8" stroke-opacity="0.05" stroke-width="1"/>
 </pattern></defs>
-<g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="32" font-weight="900" letter-spacing="2.2857142857142856" >
+<g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="normal" font-size="32" font-weight="900" letter-spacing="2.2857142857142856" >
 <g transform="translate(2 44) skewX(-16)">
 <text x="-1.4545454545454546" y="1.1636363636363638" fill="#2aa7e0" opacity="0.9">03</text>
 <text x="1.7454545454545454" y="-1.1636363636363638" fill="#e8343c" opacity="0.9">03</text>
 <text x="0" y="0" fill="#e8343c" stroke="#05070f" stroke-width="1.5" paint-order="stroke">03</text>
 </g></g>
-<g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="900" letter-spacing="1.8571428571428572" >
+<g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="normal" font-size="26" font-weight="900" letter-spacing="1.8571428571428572" >
 <g transform="translate(62 43) skewX(-16)">
 <text x="-1.1818181818181819" y="0.9454545454545455" fill="#2aa7e0" opacity="0.9">Missions</text>
 <text x="1.4181818181818182" y="-0.9454545454545455" fill="#e8343c" opacity="0.9">Missions</text>

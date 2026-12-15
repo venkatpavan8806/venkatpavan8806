@@ -14,18 +14,18 @@
 <rect width="5" height="250" fill="url(#hot)"/>
 <text x="28" y="40" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="11" letter-spacing="3" fill="#f2b33d">MISSION 06</text>
 <text x="414" y="40" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="11" letter-spacing="2" fill="#9aa3b5">FORENSICS</text>
-<g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="900" letter-spacing="1.5714285714285714" >
+<g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="normal" font-size="22" font-weight="900" letter-spacing="1.5714285714285714" >
 <g transform="translate(30 78) skewX(-16)">
 <text x="-1" y="0.8" fill="#2aa7e0" opacity="0.9">RansomTrace</text>
 <text x="1.2" y="-0.8" fill="#e8343c" opacity="0.9">RansomTrace</text>
 <text x="0" y="0" fill="#f1eee8" stroke="#05070f" stroke-width="1.5" paint-order="stroke">RansomTrace</text>
 </g></g>
-<text x="28" y="108" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#9aa3b5">Offline CLI that correlates ransomware encryption,</text>
-<text x="28" y="130" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#9aa3b5">shadow-copy deletion and registry tampering from</text>
-<text x="28" y="152" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#9aa3b5">Windows disk images into a MITRE ATT&amp;CK-tagged</text>
-<text x="28" y="174" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#9aa3b5">report.</text>
+<text x="28" y="108" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="italic" font-size="14.5" fill="#9aa3b5">Offline CLI that correlates ransomware encryption,</text>
+<text x="28" y="130" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="italic" font-size="14.5" fill="#9aa3b5">shadow-copy deletion and registry tampering from</text>
+<text x="28" y="152" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="italic" font-size="14.5" fill="#9aa3b5">Windows disk images into a MITRE ATT&amp;CK-tagged</text>
+<text x="28" y="174" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="italic" font-size="14.5" fill="#9aa3b5">report.</text>
 <rect x="28" y="200" width="64.4" height="24" rx="12" fill="#f1eee8" fill-opacity="0.06" stroke="#2e3548"/><text x="60.2" y="216.5" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9aa3b5">Python</text><rect x="100.4" y="200" width="42.2" height="24" rx="12" fill="#f1eee8" fill-opacity="0.06" stroke="#2e3548"/><text x="121.5" y="216.5" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9aa3b5">CLI</text><rect x="150.60000000000002" y="200" width="57" height="24" rx="12" fill="#f1eee8" fill-opacity="0.06" stroke="#2e3548"/><text x="179.10000000000002" y="216.5" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9aa3b5">Jinja</text>
-<text x="414" y="217" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#f2b33d">↗</text>
+<text x="414" y="217" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="italic" font-size="18" fill="#f2b33d">↗</text>
 </g>
 <rect x="1" y="1" width="438" height="248" rx="18" fill="none" stroke="#2e3548" stroke-width="2"/>
 </svg>
