@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=FF7AA2&center=true&vCenter=true&width=640&lines=Building+honest+software%3A+evidence+for+humans%2C+not+black-box+verdicts.;Every+system+has+a+weakness.+I+find+it+first.;Looking+for+a+partner+squad%3A+internships+%26+collabs." alt="Building honest software: evidence for humans, not black-box verdicts."/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=F2B33D&center=true&vCenter=true&width=640&lines=Building+honest+software%3A+evidence+for+humans%2C+not+black-box+verdicts.;Every+system+has+a+weakness.+I+find+it+first.;Looking+for+a+partner+squad%3A+internships+%26+collabs." alt="Building honest software: evidence for humans, not black-box verdicts."/>
 </p>
 
 <br/>
@@ -66,16 +66,16 @@ My degree taught me to think like an attacker. What I enjoy most, though, is bui
 <img src="./assets/h-record.svg" width="100%" alt="04 Service Record"/>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/NPTEL%20ELITE-Ethical%20Hacking%20·%20IIT%20Kharagpur-ff2e63?style=for-the-badge&labelColor=140812"/>
-  <img src="https://img.shields.io/badge/NPTEL%20ELITE-Algorithms%20·%20IIT%20Dhanbad-ff2e63?style=for-the-badge&labelColor=140812"/>
-  <img src="https://img.shields.io/badge/SMART%20INDIA%20HACKATHON-2026%20×2-ff7aa2?style=for-the-badge&labelColor=140812"/>
+  <img src="https://img.shields.io/badge/NPTEL%20ELITE-Ethical%20Hacking%20·%20IIT%20Kharagpur-e8343c?style=for-the-badge&labelColor=1c2233"/>
+  <img src="https://img.shields.io/badge/NPTEL%20ELITE-Algorithms%20·%20IIT%20Dhanbad-e8343c?style=for-the-badge&labelColor=1c2233"/>
+  <img src="https://img.shields.io/badge/SMART%20INDIA%20HACKATHON-2026%20×2-f2b33d?style=for-the-badge&labelColor=1c2233"/>
 </p>
 
 <img src="./assets/h-stats.svg" width="100%" alt="05 Telemetry"/>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=venkatpavan8806&show_icons=true&hide_border=true&border_radius=16&bg_color=0b0a12&title_color=ff7aa2&icon_color=ff2e63&text_color=c8cbe0&custom_title=Pilot%20Stats" alt="GitHub stats"/>
-  <img height="165" src="https://streak-stats.demolab.com?user=venkatpavan8806&hide_border=true&border_radius=16&background=0b0a12&ring=ff2e63&fire=ff7aa2&currStreakNum=f5f7ff&sideNums=f5f7ff&currStreakLabel=ff7aa2&sideLabels=8a93b2&dates=8a93b2&stroke=2a2f45" alt="GitHub streak"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=venkatpavan8806&show_icons=true&hide_border=true&border_radius=16&bg_color=141a28&title_color=f2b33d&icon_color=e8343c&text_color=c3c6cf&custom_title=Pilot%20Stats" alt="GitHub stats"/>
+  <img height="165" src="https://streak-stats.demolab.com?user=venkatpavan8806&hide_border=true&border_radius=16&background=141a28&ring=e8343c&fire=f2b33d&currStreakNum=f1eee8&sideNums=f1eee8&currStreakLabel=f2b33d&sideLabels=9aa3b5&dates=9aa3b5&stroke=2e3548" alt="GitHub streak"/>
 </p>
 
 <p align="center">
@@ -88,8 +88,8 @@ My degree taught me to think like an attacker. What I enjoy most, though, is bui
 <img src="./assets/h-connect.svg" width="100%" alt="06 Open Channel"/>
 
 <p align="center">
-  <a href="https://github.com/venkatpavan8806"><img src="https://img.shields.io/badge/GitHub-venkatpavan8806-ff2e63?style=for-the-badge&logo=github&logoColor=white&labelColor=140812"/></a>
-  <!-- LinkedIn: <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-ff2e63?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=140812"/></a> -->
+  <a href="https://github.com/venkatpavan8806"><img src="https://img.shields.io/badge/GitHub-venkatpavan8806-e8343c?style=for-the-badge&logo=github&logoColor=white&labelColor=1c2233"/></a>
+  <!-- LinkedIn: <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-e8343c?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1c2233"/></a> -->
 </p>
 
 <p align="center"><sub>Every system has a weakness. Every pilot needs a partner. 🤝</sub></p>
