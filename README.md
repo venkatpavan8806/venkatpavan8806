@@ -1,119 +1,58 @@
 <p align="center">
-  <img src="./assets/hero.svg" alt="A dithered gentleman in a top hat and monocle beside a terminal: whoami, venkat_pavan" width="100%"/>
+  <img src="./assets/hero.svg" width="100%" alt="Venkat Pavan: Engineer, strategist, builder of honest systems. Cyber Security @ Amrita, AI/ML, Full-stack, SIH 2026 x2."/>
 </p>
-
-<h2 align="center">Good evening. I'm Venkat Pavan 🎩</h2>
-
-<h4 align="center">Engineer · Strategist · Cyber Security @ Amrita</h4>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=E6EDF3&center=true&vCenter=true&width=600&lines=I+build+complete+systems%2C+end+to+end.;AI%2FML+%E2%80%A2+Computer+Vision+%E2%80%A2+LLMs+%26+RAG;Full-stack%2C+with+impeccable+manners.;Every+system+has+a+weakness.+I+find+it+first." alt="I build complete systems, end to end."/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=FF7AA2&center=true&vCenter=true&width=640&lines=Building+honest+software%3A+evidence+for+humans%2C+not+black-box+verdicts.;Every+system+has+a+weakness.+I+find+it+first.;Looking+for+a+partner+squad%3A+internships+%26+collabs." alt="Building honest software: evidence for humans, not black-box verdicts."/>
 </p>
-
-<p align="center"><sub>Building honest software: evidence and probabilities for humans to decide with, never black-box verdicts.</sub></p>
 
 <br/>
 
-## 🗝️ About Me
+<img src="./assets/h-about.svg" width="100%" alt="01 About the Pilot"/>
 
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="56%" valign="top">
 
-**Venkat Pavan** here. I'm a B.Tech **Cyber Security** student at **Amrita Vishwa Vidyapeetham, Chennai**. My degree taught me to think like an attacker. What I enjoy most is building complete systems end to end.
+I'm **Venkat Pavan Pasam**, a B.Tech **Cyber Security** student at **Amrita Vishwa Vidyapeetham, Chennai**.
 
-- **AI/ML:** computer vision (YOLO11, OpenCV), LLM & RAG pipelines, graph analytics, time-series forecasting
-- **Full-stack:** Next.js, React, TypeScript, FastAPI, Postgres / Supabase
-- **Security:** forensics, threat detection, secure design, built into everything
+My degree taught me to think like an attacker. What I enjoy most, though, is building **complete systems end to end**: data pipelines, ML models, backends, and the interface on top.
 
-Two builds at **Smart India Hackathon 2026**, and **NPTEL Elite** in both Ethical Hacking and Algorithms.
+- 🧠 **AI/ML:** computer vision (YOLO11, OpenCV), LLM & RAG pipelines, graph analytics, time-series forecasting
+- 🛠️ **Full-stack:** Next.js, React, TypeScript, FastAPI, Postgres / Supabase
+- 🛡️ **Security:** forensics, threat detection, secure design, built into everything
 
-Currently sharpening **DSA** and shipping side projects. Open to **SWE, ML/AI and security internships**.
+🏆 Two builds at **Smart India Hackathon 2026** · 🎓 **NPTEL Elite** in Ethical Hacking and Algorithms
 
-> *"I don't break systems. I simply understand them better than the people who built them. With permission, of course."*
+🔭 Sharpening **DSA** and shipping side projects. Open to **SWE, ML/AI and security internships**.
 
 </td>
-<td width="40%" align="center" valign="middle">
-  <img src="./assets/king.svg" alt="Dithered chess king" width="260"/>
+<td width="44%" align="center" valign="middle">
+  <img src="./assets/pilot.svg" width="100%" alt="Pilot data: venkat_pavan, B.Tech Cyber Security, Amrita Chennai, AI/ML, Full-stack, Security"/>
 </td>
 </tr>
 </table>
 
-## 🤝 Connect
+<img src="./assets/h-stack.svg" width="100%" alt="02 Loadout"/>
 
 <p align="center">
-  <a href="https://github.com/venkatpavan8806"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="44" alt="GitHub"/></a>
-  <!-- LinkedIn: <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="44" alt="LinkedIn"/></a> -->
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts,react,nextjs,nodejs,fastapi,flask,tailwind&theme=dark&perline=11" alt="Python, C++, Java, JavaScript, TypeScript, React, Next.js, Node.js, FastAPI, Flask, Tailwind"/><br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv,postgres,sqlite,supabase,prisma,vercel,linux,kali,git&theme=dark&perline=11" alt="PyTorch, scikit-learn, OpenCV, PostgreSQL, SQLite, Supabase, Prisma, Vercel, Linux, Kali, Git"/>
 </p>
 
-## 💻 Tech Stack
+<img src="./assets/h-missions.svg" width="100%" alt="03 Missions"/>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts,react,nextjs,nodejs,fastapi,flask,tailwind&theme=dark&perline=11" alt="languages and frameworks"/><br/>
-  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv,postgres,sqlite,supabase,prisma,vercel,linux,kali,git&theme=dark&perline=11" alt="ml, data and tools"/>
+  <a href="https://github.com/venkatpavan8806/terrain-aware-aerial-detection"><img src="./assets/p-aerial.svg" width="49%" alt="Terrain-Aware Aerial Detection: dust/glare recognition (~95%) plus YOLO11n detection. PyTorch, YOLO11, OpenCV."/></a>
+  <a href="https://github.com/venkatpavan8806/ASTRA-MESH"><img src="./assets/p-astra.svg" width="49%" alt="ASTRA-MESH: multilingual agricultural RAG assistant over WhatsApp. Python, FAISS, Qwen2.5."/></a>
+  <a href="https://github.com/venkatpavan8806/Consolidated-Intelligence-Platform-"><img src="./assets/p-intel.svg" width="49%" alt="Consolidated Intelligence Platform (SIH 2026): identity resolution and relationship-graph analytics. FastAPI, NetworkX, React."/></a>
+  <a href="https://siege-app-pvmc.vercel.app/dashboard"><img src="./assets/p-siege.svg" width="49%" alt="Siege (live): website defacement detection with LLM classification. Next.js, Postgres, Prisma."/></a>
+  <a href="https://github.com/venkatpavan8806/Network-attack-forecasting"><img src="./assets/p-forecast.svg" width="49%" alt="Network Attack Forecasting (SIH 2026): calibrated infiltration forecasts from raw telemetry. Python, ML, TypeScript."/></a>
+  <a href="https://github.com/venkatpavan8806/CYBER-FORENSICS"><img src="./assets/p-ransom.svg" width="49%" alt="RansomTrace: ransomware forensics from Windows disk images, MITRE ATT&CK-tagged. Python, CLI, Jinja."/></a>
 </p>
-
-## 🗂️ The Operations
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🛰️ [Terrain-Aware Aerial Detection](https://github.com/venkatpavan8806/terrain-aware-aerial-detection)**<br/>
-<sub>`OP: CLEAR SKIES` · computer vision</sub>
-
-Recognises dust/haze vs. sun glare in drone images (**~95% accuracy**), applies the matching restoration, then detects objects with **YOLO11n**. It recovers mAP50 with no detector retraining.
-
-</td>
-<td width="50%" valign="top">
-
-**🌾 [ASTRA-MESH](https://github.com/venkatpavan8806/ASTRA-MESH)**<br/>
-<sub>`OP: HARVEST` · LLMs & RAG</sub>
-
-Multilingual agricultural assistant over WhatsApp, using FAISS retrieval, NLLB translation and Qwen2.5, with dataset-integrity hashing and audit logs.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**🕸️ [Consolidated Intelligence Platform](https://github.com/venkatpavan8806/Consolidated-Intelligence-Platform-)**<br/>
-<sub>`OP: THE WEB` · SIH 2026 · graph analytics + full-stack</sub>
-
-Resolves identities across reports, call records and transactions, builds a relationship graph and surfaces hidden patterns, all as evidence-backed leads in an investigator dashboard.
-
-</td>
-<td width="50%" valign="top">
-
-**🧱 [Siege](https://github.com/venkatpavan8806/siege-app)**<br/>
-<sub>`OP: SIEGE` · full-stack + LLM · [live ↗](https://siege-app-pvmc.vercel.app/dashboard)</sub>
-
-Watches websites for content changes, has an LLM classify each one as benign or likely defacement, and alerts with an explainable risk score.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**📈 [Network Attack Forecasting](https://github.com/venkatpavan8806/Network-attack-forecasting)**<br/>
-<sub>`OP: FORESIGHT` · SIH 2026 · time-series ML</sub>
-
-Forecasts infiltration likelihood from raw network telemetry before anything is flagged, as a calibrated and explained probability trajectory.
-
-</td>
-<td width="50%" valign="top">
-
-**🔍 [RansomTrace](https://github.com/venkatpavan8806/CYBER-FORENSICS)**<br/>
-<sub>`OP: AFTERMATH` · forensics tooling</sub>
-
-Offline CLI that correlates ransomware encryption, shadow-copy deletion and registry tampering from Windows disk images into a MITRE ATT&CK-tagged report.
-
-</td>
-</tr>
-</table>
 
 <details>
-<summary><b>🗃️ Classified archives</b></summary>
+<summary><b>More from the hangar</b></summary>
 <br/>
 
 | Project | What it is | Stack |
@@ -124,21 +63,19 @@ Offline CLI that correlates ransomware encryption, shadow-copy deletion and regi
 
 </details>
 
-## 🏅 Credentials
+<img src="./assets/h-record.svg" width="100%" alt="04 Service Record"/>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/NPTEL%20ELITE-Ethical%20Hacking%20·%20IIT%20Kharagpur-e6edf3?style=for-the-badge&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/NPTEL%20ELITE-Algorithms%20·%20IIT%20Dhanbad-e6edf3?style=for-the-badge&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/SMART%20INDIA%20HACKATHON-2026%20×2-e5484d?style=for-the-badge&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/NPTEL%20ELITE-Ethical%20Hacking%20·%20IIT%20Kharagpur-ff2e63?style=for-the-badge&labelColor=140812"/>
+  <img src="https://img.shields.io/badge/NPTEL%20ELITE-Algorithms%20·%20IIT%20Dhanbad-ff2e63?style=for-the-badge&labelColor=140812"/>
+  <img src="https://img.shields.io/badge/SMART%20INDIA%20HACKATHON-2026%20×2-ff7aa2?style=for-the-badge&labelColor=140812"/>
 </p>
 
-## 📊 GitHub Stats
+<img src="./assets/h-stats.svg" width="100%" alt="05 Telemetry"/>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=venkatpavan8806&hide_border=true&background=0d1117&ring=e6edf3&fire=e5484d&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=e6edf3&sideLabels=8b949e&dates=8b949e&stroke=30363d" alt="GitHub streak"/>
-</p>
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=venkatpavan8806&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&icon_color=e5484d&text_color=8b949e&custom_title=The%20Record" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=venkatpavan8806&show_icons=true&hide_border=true&border_radius=16&bg_color=0b0a12&title_color=ff7aa2&icon_color=ff2e63&text_color=c8cbe0&custom_title=Pilot%20Stats" alt="GitHub stats"/>
+  <img height="165" src="https://streak-stats.demolab.com?user=venkatpavan8806&hide_border=true&border_radius=16&background=0b0a12&ring=ff2e63&fire=ff7aa2&currStreakNum=f5f7ff&sideNums=f5f7ff&currStreakLabel=ff7aa2&sideLabels=8a93b2&dates=8a93b2&stroke=2a2f45" alt="GitHub streak"/>
 </p>
 
 <p align="center">
@@ -148,4 +85,11 @@ Offline CLI that correlates ransomware encryption, shadow-copy deletion and regi
   </picture>
 </p>
 
-<p align="center"><sub><code>$ exit</code> · until we meet again.</sub></p>
+<img src="./assets/h-connect.svg" width="100%" alt="06 Open Channel"/>
+
+<p align="center">
+  <a href="https://github.com/venkatpavan8806"><img src="https://img.shields.io/badge/GitHub-venkatpavan8806-ff2e63?style=for-the-badge&logo=github&logoColor=white&labelColor=140812"/></a>
+  <!-- LinkedIn: <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-ff2e63?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=140812"/></a> -->
+</p>
+
+<p align="center"><sub>Every system has a weakness. Every pilot needs a partner. 🤝</sub></p>
