@@ -10,7 +10,7 @@
 </pattern>
 <linearGradient id="shade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#05070f" stop-opacity="0.92"/><stop offset="0.45" stop-color="#05070f" stop-opacity="0.75"/><stop offset="0.7" stop-color="#05070f" stop-opacity="0.05"/><stop offset="1" stop-color="#05070f" stop-opacity="0"/></linearGradient>
 <linearGradient id="lfade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d1019" stop-opacity="0.9"/><stop offset="1" stop-color="#0d1019" stop-opacity="0"/></linearGradient>
-<clipPath id="frame"><rect width="1200" height="440" rx="22"/></clipPath>
+<clipPath id="frame"><path d="M24 0H1176V8H1184V16H1192V24H1200V416H1192V424H1184V432H1176V440H24V432H16V424H8V416H0V24H8V16H16V8H24V0Z"/></clipPath>
 </defs>
 <g clip-path="url(#frame)">
 <rect width="1200" height="440" fill="url(#bg)"/>
@@ -56,5 +56,5 @@
 <text x="1120" y="388" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="12" letter-spacing="3" fill="#9aa3b5" opacity="0">CHENNAI</text>
 <rect x="80" y="382" width="220" height="2" fill="url(#fade)"/>
 </g>
-<rect x="1" y="1" width="1198" height="438" rx="22" fill="none" stroke="#2e3548" stroke-width="2"/>
+<path d="M25 1H1175V9H1183V17H1191V25H1199V415H1191V423H1183V431H1175V439H25V431H17V423H9V415H1V25H9V17H17V9H25V1Z" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2" shape-rendering="crispEdges"/>
 </svg>

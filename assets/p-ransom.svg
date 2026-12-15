@@ -7,11 +7,13 @@
 <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
 <pattern id="hex" width="28" height="48.5" patternUnits="userSpaceOnUse" patternTransform="scale(1)">
   <path d="M14 0 L28 8.08 L28 24.25 L14 32.33 L0 24.25 L0 8.08 Z M14 32.33 L14 48.5" fill="none" stroke="#f1eee8" stroke-opacity="0.05" stroke-width="1"/>
-</pattern><clipPath id="f"><rect width="440" height="250" rx="18"/></clipPath></defs>
-<g clip-path="url(#f)">
-<rect width="440" height="250" fill="url(#bg)"/>
+</pattern><clipPath id="gl"><path d="M18 0H422V6H428V12H434V18H440V232H434V238H428V244H422V250H18V244H12V238H6V232H0V18H6V12H12V6H18V0Z"/></clipPath>
+<linearGradient id="glg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.03"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.07"/></linearGradient>
+<linearGradient id="gls" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<g clip-path="url(#gl)">
+<rect width="440" height="250" fill="#0b0e18" opacity="0.82"/><g shape-rendering="crispEdges"><rect x="256" y="136" width="12" height="12" fill="#e8343c" opacity="0.13"/><rect x="48" y="120" width="16" height="16" fill="#2aa7e0" opacity="0.05"/><rect x="232" y="144" width="24" height="24" fill="#f2b33d" opacity="0.18"/><rect x="72" y="8" width="24" height="24" fill="#ff6a2b" opacity="0.09"/><rect x="192" y="16" width="8" height="8" fill="#e8343c" opacity="0.12"/><rect x="152" y="144" width="16" height="16" fill="#2aa7e0" opacity="0.15"/><rect x="80" y="104" width="24" height="24" fill="#f2b33d" opacity="0.06"/><rect x="344" y="64" width="24" height="24" fill="#ff6a2b" opacity="0.10"/><rect x="280" y="152" width="16" height="16" fill="#e8343c" opacity="0.09"/><rect x="96" y="64" width="12" height="12" fill="#2aa7e0" opacity="0.15"/><rect x="176" y="8" width="16" height="16" fill="#f2b33d" opacity="0.17"/><rect x="328" y="152" width="24" height="24" fill="#ff6a2b" opacity="0.14"/></g>
 <circle cx="410" cy="20" r="90" fill="#e8343c" opacity="0.14" filter="url(#soft)"/>
-<rect width="5" height="250" fill="url(#hot)"/>
+<g shape-rendering="crispEdges"><rect x="0" y="24" width="6" height="202" fill="url(#hot)"/></g>
 <text x="28" y="40" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="11" letter-spacing="3" fill="#f2b33d">MISSION 06</text>
 <text x="414" y="40" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="11" letter-spacing="2" fill="#9aa3b5">FORENSICS</text>
 <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="normal" font-size="22" font-weight="900" letter-spacing="1.5714285714285714" >
@@ -26,6 +28,9 @@
 <text x="28" y="174" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="italic" font-size="14.5" fill="#9aa3b5">report.</text>
 <rect x="28" y="200" width="64.4" height="24" rx="12" fill="#f1eee8" fill-opacity="0.06" stroke="#2e3548"/><text x="60.2" y="216.5" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9aa3b5">Python</text><rect x="100.4" y="200" width="42.2" height="24" rx="12" fill="#f1eee8" fill-opacity="0.06" stroke="#2e3548"/><text x="121.5" y="216.5" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9aa3b5">CLI</text><rect x="150.60000000000002" y="200" width="57" height="24" rx="12" fill="#f1eee8" fill-opacity="0.06" stroke="#2e3548"/><text x="179.10000000000002" y="216.5" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9aa3b5">Jinja</text>
 <text x="414" y="217" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="italic" font-size="18" fill="#f2b33d">↗</text>
+<rect width="440" height="250" fill="url(#glg)"/>
+<polygon points="242.00000000000003,0 316.8,0 206.79999999999998,250 132,250" fill="url(#gls)"><animateTransform attributeName="transform" type="translate" values="-440 0;440 0;440 0" keyTimes="0;0.35;1" dur="7s" repeatCount="indefinite"/></polygon>
+<g shape-rendering="crispEdges"><rect x="18" y="2" width="154" height="2" fill="#fff" opacity="0.35"/><rect x="2" y="18" width="2" height="75" fill="#fff" opacity="0.25"/></g>
 </g>
-<rect x="1" y="1" width="438" height="248" rx="18" fill="none" stroke="#2e3548" stroke-width="2"/>
+<path d="M18 0H422V6H428V12H434V18H440V232H434V238H428V244H422V250H18V244H12V238H6V232H0V18H6V12H12V6H18V0Z" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2" shape-rendering="crispEdges"/>
 </svg>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-v6.svg?v=6" width="100%" alt="Venkat Pavan: Engineer, strategist, builder of honest systems. Cyber Security @ Amrita, AI/ML, Full-stack, NPTEL Elite x2."/>
+  <img src="./assets/banner-v7.svg?v=7" width="100%" alt="Venkat Pavan: Engineer, strategist, builder of honest systems. Cyber Security @ Amrita, AI/ML, Full-stack, NPTEL Elite x2."/>
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
 
 <br/>
 
-<img src="./assets/h-about.svg?v=6" width="100%" alt="01 About the Pilot"/>
+<img src="./assets/h-about.svg?v=7" width="100%" alt="01 About the Pilot"/>
 
 <table>
 <tr>
@@ -33,22 +33,22 @@ My degree taught me to think like an attacker. What I enjoy most, though, is bui
 </tr>
 </table>
 
-<img src="./assets/h-stack.svg?v=6" width="100%" alt="02 Loadout"/>
+<img src="./assets/h-stack.svg?v=7" width="100%" alt="02 Loadout"/>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts,react,nextjs,nodejs,fastapi,flask,tailwind&theme=dark&perline=11" alt="Python, C++, Java, JavaScript, TypeScript, React, Next.js, Node.js, FastAPI, Flask, Tailwind"/><br/>
   <img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv,postgres,sqlite,supabase,prisma,vercel,linux,kali,git&theme=dark&perline=11" alt="PyTorch, scikit-learn, OpenCV, PostgreSQL, SQLite, Supabase, Prisma, Vercel, Linux, Kali, Git"/>
 </p>
 
-<img src="./assets/h-missions.svg?v=6" width="100%" alt="03 Missions"/>
+<img src="./assets/h-missions.svg?v=7" width="100%" alt="03 Missions"/>
 
 <p align="center">
-  <a href="https://github.com/venkatpavan8806/terrain-aware-aerial-detection"><img src="./assets/p-aerial.svg?v=6" width="49%" alt="Terrain-Aware Aerial Detection: dust/glare recognition (~95%) plus YOLO11n detection. PyTorch, YOLO11, OpenCV."/></a>
-  <a href="https://github.com/venkatpavan8806/ASTRA-MESH"><img src="./assets/p-astra.svg?v=6" width="49%" alt="ASTRA-MESH: multilingual agricultural RAG assistant over WhatsApp. Python, FAISS, Qwen2.5."/></a>
-  <a href="https://github.com/venkatpavan8806/Consolidated-Intelligence-Platform-"><img src="./assets/p-intel.svg?v=6" width="49%" alt="Consolidated Intelligence Platform: identity resolution and relationship-graph analytics. FastAPI, NetworkX, React."/></a>
-  <a href="https://siege-app-pvmc.vercel.app/dashboard"><img src="./assets/p-siege.svg?v=6" width="49%" alt="Siege (live): website defacement detection with LLM classification. Next.js, Postgres, Prisma."/></a>
-  <a href="https://github.com/venkatpavan8806/Network-attack-forecasting"><img src="./assets/p-forecast.svg?v=6" width="49%" alt="Network Attack Forecasting: calibrated infiltration forecasts from raw telemetry. Python, ML, TypeScript."/></a>
-  <a href="https://github.com/venkatpavan8806/CYBER-FORENSICS"><img src="./assets/p-ransom.svg?v=6" width="49%" alt="RansomTrace: ransomware forensics from Windows disk images, MITRE ATT&CK-tagged. Python, CLI, Jinja."/></a>
+  <a href="https://github.com/venkatpavan8806/terrain-aware-aerial-detection"><img src="./assets/p-aerial.svg?v=7" width="49%" alt="Terrain-Aware Aerial Detection: dust/glare recognition (~95%) plus YOLO11n detection. PyTorch, YOLO11, OpenCV."/></a>
+  <a href="https://github.com/venkatpavan8806/ASTRA-MESH"><img src="./assets/p-astra.svg?v=7" width="49%" alt="ASTRA-MESH: multilingual agricultural RAG assistant over WhatsApp. Python, FAISS, Qwen2.5."/></a>
+  <a href="https://github.com/venkatpavan8806/Consolidated-Intelligence-Platform-"><img src="./assets/p-intel.svg?v=7" width="49%" alt="Consolidated Intelligence Platform: identity resolution and relationship-graph analytics. FastAPI, NetworkX, React."/></a>
+  <a href="https://siege-app-pvmc.vercel.app/dashboard"><img src="./assets/p-siege.svg?v=7" width="49%" alt="Siege (live): website defacement detection with LLM classification. Next.js, Postgres, Prisma."/></a>
+  <a href="https://github.com/venkatpavan8806/Network-attack-forecasting"><img src="./assets/p-forecast.svg?v=7" width="49%" alt="Network Attack Forecasting: calibrated infiltration forecasts from raw telemetry. Python, ML, TypeScript."/></a>
+  <a href="https://github.com/venkatpavan8806/CYBER-FORENSICS"><img src="./assets/p-ransom.svg?v=7" width="49%" alt="RansomTrace: ransomware forensics from Windows disk images, MITRE ATT&CK-tagged. Python, CLI, Jinja."/></a>
 </p>
 
 <details>
@@ -63,28 +63,21 @@ My degree taught me to think like an attacker. What I enjoy most, though, is bui
 
 </details>
 
-<img src="./assets/h-record.svg?v=6" width="100%" alt="04 Service Record"/>
+<img src="./assets/h-record.svg?v=7" width="100%" alt="04 Service Record"/>
 
 <p align="center">
   <img src="https://img.shields.io/badge/NPTEL%20ELITE-Ethical%20Hacking%20·%20IIT%20Kharagpur-e8343c?style=for-the-badge&labelColor=1c2233"/>
   <img src="https://img.shields.io/badge/NPTEL%20ELITE-Algorithms%20·%20IIT%20Dhanbad-e8343c?style=for-the-badge&labelColor=1c2233"/>
 </p>
 
-<img src="./assets/h-stats.svg?v=6" width="100%" alt="05 Telemetry"/>
+<img src="./assets/h-stats.svg?v=7" width="100%" alt="05 Telemetry"/>
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=venkatpavan8806&show_icons=true&hide_border=true&border_radius=16&bg_color=141a28&title_color=f2b33d&icon_color=e8343c&text_color=c3c6cf&custom_title=Pilot%20Stats" alt="GitHub stats"/>
   <img height="165" src="https://streak-stats.demolab.com?user=venkatpavan8806&hide_border=true&border_radius=16&background=141a28&ring=e8343c&fire=f2b33d&currStreakNum=f1eee8&sideNums=f1eee8&currStreakLabel=f2b33d&sideLabels=9aa3b5&dates=9aa3b5&stroke=2e3548" alt="GitHub streak"/>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/venkatpavan8806/venkatpavan8806/output/github-snake-dark.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/venkatpavan8806/venkatpavan8806/output/github-snake.svg" />
-  </picture>
-</p>
-
-<a href="mailto:pasamvenkatpavan@gmail.com?subject=%5BVP-CONNECT%5D%20Interested%20in%20Connecting&body=Dear%20Venkat%2C%0A%0AI%20hope%20you%20are%20doing%20well.%20I%20would%20like%20to%20connect%20with%20you%20to%20discuss%20a%20potential%20opportunity.%0A%0APlease%20let%20me%20know%20a%20convenient%20time%20for%20a%20brief%20conversation.%0A%0ABest%20regards"><img src="./assets/closing.svg?v=6" width="100%" alt="Security systems fail more often due to human error than technical flaws. Open to internships and collaborations."/></a>
+<a href="mailto:pasamvenkatpavan@gmail.com?subject=%5BVP-CONNECT%5D%20Interested%20in%20Connecting&body=Dear%20Venkat%2C%0A%0AI%20hope%20you%20are%20doing%20well.%20I%20would%20like%20to%20connect%20with%20you%20to%20discuss%20a%20potential%20opportunity.%0A%0APlease%20let%20me%20know%20a%20convenient%20time%20for%20a%20brief%20conversation.%0A%0ABest%20regards"><img src="./assets/closing.svg?v=7" width="100%" alt="Security systems fail more often due to human error than technical flaws. Open to internships and collaborations."/></a>
 
 <p align="center">
   <a href="mailto:pasamvenkatpavan@gmail.com?subject=%5BVP-CONNECT%5D%20Interested%20in%20Connecting&body=Dear%20Venkat%2C%0A%0AI%20hope%20you%20are%20doing%20well.%20I%20would%20like%20to%20connect%20with%20you%20to%20discuss%20a%20potential%20opportunity.%0A%0APlease%20let%20me%20know%20a%20convenient%20time%20for%20a%20brief%20conversation.%0A%0ABest%20regards"><img src="https://img.shields.io/badge/✉%20Open%20to%20internships%20%26%20collaborations-Click%20to%20email%20me-e8343c?style=for-the-badge&labelColor=1c2233" alt="Open to internships and collaborations: click to email me"/></a>
