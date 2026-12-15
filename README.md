@@ -28,7 +28,7 @@ My degree taught me to think like an attacker. What I enjoy most, though, is bui
 
 </td>
 <td width="44%" align="center" valign="middle">
-  <img src="./assets/mecha.svg" width="100%" alt="Original pixel-art mecha in white armour with gold trim and red accents, standing by"/>
+  <img src="./assets/strelizia.png" width="100%" alt="Pixel-art mecha"/>
 </td>
 </tr>
 </table>
@@ -85,11 +85,10 @@ My degree taught me to think like an attacker. What I enjoy most, though, is bui
   </picture>
 </p>
 
-<img src="./assets/h-connect.svg" width="100%" alt="06 Open Channel"/>
+<img src="./assets/closing.svg" width="100%" alt="Every system has a weakness. Every pilot needs a partner. Open to internships and collaborations."/>
 
 <p align="center">
   <a href="https://github.com/venkatpavan8806"><img src="https://img.shields.io/badge/GitHub-venkatpavan8806-e8343c?style=for-the-badge&logo=github&logoColor=white&labelColor=1c2233"/></a>
   <!-- LinkedIn: <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-e8343c?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1c2233"/></a> -->
 </p>
 
-<p align="center"><sub>Every system has a weakness. Every pilot needs a partner. 🤝</sub></p>
