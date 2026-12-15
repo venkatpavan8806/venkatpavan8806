@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-train.svg" width="100%" alt="Venkat Pavan: Engineer, strategist, builder of honest systems. Cyber Security @ Amrita, AI/ML, Full-stack, SIH 2026 x2."/>
+  <img src="./assets/banner-v3.svg" width="100%" alt="Venkat Pavan: Engineer, strategist, builder of honest systems. Cyber Security @ Amrita, AI/ML, Full-stack, SIH 2026 x2."/>
 </p>
 
 <p align="center">

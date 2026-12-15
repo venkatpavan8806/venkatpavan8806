@@ -30,7 +30,12 @@
 
 <text x="80" y="102" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="14" letter-spacing="4" fill="#f2b33d">PILOT PROFILE  //  CODE 8806</text>
 <circle cx="64" cy="97" r="5" fill="#e8343c"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
-<text x="76" y="172" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="2" fill="#f1eee8">VENKAT <tspan fill="url(#hot)">PAVAN</tspan></text>
+<g transform="translate(96 0) skewX(-14)" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="70" font-weight="900" letter-spacing="5">
+<text x="72" y="175" fill="#2aa7e0" opacity="0.9">VENKAT PAVAN</text>
+<text x="80" y="169" fill="#e8343c" opacity="0.9">VENKAT PAVAN</text>
+<text x="76" y="172" fill="#f1eee8" stroke="#05070f" stroke-width="3" paint-order="stroke">VENKAT PAVAN</text>
+</g>
+<g opacity="0.85"><rect x="40" y="186" width="70" height="3" fill="#2aa7e0"/><rect x="30" y="192" width="50" height="3" fill="#e8343c"/></g>
 <rect x="80" y="196" height="4" rx="2" fill="url(#hot)" width="0"><animate attributeName="width" values="0;420;420" keyTimes="0;0.25;1" dur="4s" fill="freeze"/></rect>
 <text x="80" y="240" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#9aa3b5" letter-spacing="1">Engineer  ·  Strategist  ·  Builder of honest systems</text>
 <text x="80" y="292" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="18" fill="#f1eee8" opacity="1"><tspan fill="#e8343c">&gt; </tspan>I build complete systems, end to end.<animate attributeName="opacity" dur="9s" repeatCount="indefinite" values="1;1;1;1;0;0" keyTimes="0;0.01;0.02;0.303;0.333;1"/></text>
