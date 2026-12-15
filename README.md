@@ -28,7 +28,7 @@ My degree taught me to think like an attacker. What I enjoy most, though, is bui
 
 </td>
 <td width="44%" align="center" valign="middle">
-  <img src="./assets/pilot.svg" width="100%" alt="Pilot data: venkat_pavan, B.Tech Cyber Security, Amrita Chennai, AI/ML, Full-stack, Security"/>
+  <img src="./assets/mecha.svg" width="100%" alt="Original pixel-art mecha in white armour with gold trim and red accents, standing by"/>
 </td>
 </tr>
 </table>
