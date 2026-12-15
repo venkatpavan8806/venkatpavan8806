@@ -12,7 +12,7 @@
 <rect width="440" height="250" fill="url(#bg)"/>
 <circle cx="410" cy="20" r="90" fill="#e8343c" opacity="0.14" filter="url(#soft)"/>
 <rect width="5" height="250" fill="url(#hot)"/>
-<text x="28" y="40" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="11" letter-spacing="3" fill="#f2b33d">MISSION 05 · SIH 2026</text>
+<text x="28" y="40" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="11" letter-spacing="3" fill="#f2b33d">MISSION 05</text>
 <text x="414" y="40" text-anchor="end" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="11" letter-spacing="2" fill="#9aa3b5">TIME-SERIES ML</text>
 <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="normal" font-size="22" font-weight="900" letter-spacing="1.5714285714285714" >
 <g transform="translate(30 78) skewX(-16)">
